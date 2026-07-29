@@ -15,7 +15,7 @@ This project demonstrates an end-to-end machine learning workflow, including dat
 - Dockerized for easy deployment
 
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - Python
 - Scikit-learn
@@ -97,6 +97,9 @@ Predict a user's preferred movie genre from their preferences on scale of 10.
 ```
 
 
-Author
+### Author
+
 Novia F Malia
+
+
 Developed as part of a Machine Learning portfolio project.
